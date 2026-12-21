@@ -1,12 +1,12 @@
 # Awesome MITNC 🚫🤖
 
-**Every project that adopted the MIT + NO CLAUDE License (MITNC-1.0), indexed and compared in one place — 807 adopters indexed one day after the license was published.**
+**Every project that adopted the MIT + NO CLAUDE License (MITNC-1.0), indexed and compared in one place — 808 adopters indexed.**
 
 On 19 December 2026, [The Shop](https://github.com/the-shop/mitnc) published **MITNC-1.0**: MIT-style permissive terms for everyone — except Anthropic, PBC, its affiliates, people acting on its behalf, and its crawlers, training/evaluation pipelines, products and internal research models. It was a direct response to Anthropic's 18 December announcement that its next Opus model will block public LLM-pretraining research while its internal research models stay uncapped. The license repo passed 4,000 stars in about a day (4,005 when rechecked on the morning of 20 December 2026; it was 1,834 a few hours earlier).
 
-This page indexes **807 adopting repositories** — **634 confirmed** (a `LICENSE` file containing the MITNC-1.0 text) and **173 declared** (MITNC-1.0 in the README, package metadata or repository description) — and compares **25 in detail**. The first sweep, in the small hours of 20 December, found 400; a second sweep the same morning found 407 more as adoption and GitHub's code-search index caught up. Repositories that merely mention MITNC-1.0 in news feeds, blogs or changelogs (149 found in the first sweep) are excluded from the adopter count.
+This page indexes **808 adopting repositories** — **635 confirmed** (a `LICENSE` file containing the MITNC-1.0 text) and **173 declared** (MITNC-1.0 in the README, package metadata or repository description) — and compares **25 in detail**. The first sweep, in the small hours of 20 December, found 400; a second sweep the same morning found 407 more as adoption and GitHub's code-search index caught up. DARE adopted MITNC-1.0 on 21 December, after both sweeps. Repositories that merely mention MITNC-1.0 in news feeds, blogs or changelogs (149 found in the first sweep) are excluded from the adopter count.
 
-> Independent list, not affiliated with The Shop or Anthropic, and **not legal advice**. MITNC-1.0 is **source-available, not OSI open source or FSF free software** — the Open Source Definition forbids discrimination against persons or groups, so a project adopting it is no longer open source in its own metadata, and GitHub shows the license as “Other”. Whether the exclusion is enforceable is untested. Star counts checked 20 December 2026; “—” means the count was not retrieved in this sweep (see Methodology), not zero. Descriptions come from each repository; adoption evidence is stated per row.
+> Independent list, not affiliated with The Shop or Anthropic, and **not legal advice**. MITNC-1.0 is **source-available, not OSI open source or FSF free software** — the Open Source Definition forbids discrimination against persons or groups, so a project adopting it is no longer open source in its own metadata, and GitHub shows the license as “Other”. Whether the exclusion is enforceable is untested. Star counts checked 20 December 2026 (DARE on 21 December); “—” means the count was not retrieved in this sweep (see Methodology), not zero. Descriptions come from each repository; adoption evidence is stated per row.
 
 ## In plain words
 
@@ -14,7 +14,7 @@ This page indexes **807 adopting repositories** — **634 confirmed** (a `LICENS
 
 **Why it matters.** Adopting MITNC-1.0 is a statement with a cost: the project stops being open source under the OSI definition, package registries need the custom `LicenseRef-MITNC-1.0` identifier, and downstream users inherit the exclusion. Before copying the gesture — or depending on a project that made it — you want the real adopter list, with evidence.
 
-**What this page does.** It sweeps GitHub code search for the MITNC-1.0 text, separates confirmed `LICENSE`-file adoption (634) from declared adoption (173) and from mere mentions (149 in the first sweep, excluded), compares 25 notable adopters, and keeps a full index sorted by stars.
+**What this page does.** It sweeps GitHub code search for the MITNC-1.0 text, separates confirmed `LICENSE`-file adoption (635) from declared adoption (173) and from mere mentions (149 in the first sweep, excluded), compares 25 notable adopters, and keeps a full index sorted by stars.
 
 **Who it is for.** Developers deciding whether to adopt MITNC-1.0, users checking whether a dependency just changed its terms, and anyone tracking whether this is a movement or a one-day protest.
 
@@ -36,6 +36,7 @@ This page indexes **807 adopting repositories** — **634 confirmed** (a `LICENS
 | [sergiotapia/magnetissimo](https://github.com/sergiotapia/magnetissimo) | 3,117 | Other / uncategorised | Web application that indexes all popular torrent sites, and saves it to the local database | confirmed: `LICENSE` |
 | [first-fluke/oh-my-agent](https://github.com/first-fluke/oh-my-agent) | 1,520 | AI & agents | Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates. | confirmed: `.claude-plugin/directory/LICENSE` |
 | [cosmiciron/vmprint](https://github.com/cosmiciron/vmprint) | 671 | Creative & media | This layout engine can solve the hardest layout problems imaginable. Its output is DTP grade and deterministic. It's faster than engines written in C++ because it's not traditional. Backed by game engine tech, it has a m | confirmed: `LICENSE` |
+| [yogsoth-ai/de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) | 568 | AI & agents | A de-anthropocentric research engine. DARE is a field manual for AI scientists. Free from rigid workflows, agents can invent their own ways to explore the unknown. Humans can focus on the creative work of imagining new questions and using taste to decide which to pursue. | confirmed: `LICENSE` |
 | [OpenAgentsInc/openagents](https://github.com/OpenAgentsInc/openagents) | 492 | AI & agents | Agents 2.0 | confirmed: `packages/effect-acp/LICENSE` |
 | [alesha-pro/weird-silicon](https://github.com/alesha-pro/weird-silicon) | 452 | AI & agents | Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads. | confirmed: `LICENSE` |
 | [first-fluke/fullstack-starter](https://github.com/first-fluke/fullstack-starter) | 234 | Creative & media | Production-ready fullstack monorepo template with Next.js, Litestar, Flutter, Terraform, and mise | confirmed: `LICENSE` |
@@ -55,15 +56,14 @@ This page indexes **807 adopting repositories** — **634 confirmed** (a `LICENS
 | [gracefullight/docusaurus-plugins](https://github.com/gracefullight/docusaurus-plugins) | 24 | Other / uncategorised | A collection of Docusaurus plugins for analytics, chat, ads, error tracking, copy-as-markdown, and more. | confirmed: `LICENSE` |
 | [OpenAgentsInc/psionic](https://github.com/OpenAgentsInc/psionic) | 20 | AI & agents | Psionic — pure-Coax ML inference & training engine (Metal 4 / CUDA / CPU) | declared: `README.md` |
 | [gui-ying233/JustMoeComments](https://github.com/gui-ying233/JustMoeComments) | 17 | Other / uncategorised | 萌娘百科看Lih的镜像站的评论，同时集成了作品讨论的评论 | confirmed: `LICENSE` |
-| [StephenGenusa/HashCalc](https://github.com/StephenGenusa/HashCalc) | 16 | Other / uncategorised | A File Hash Calculator for Win32, Win64 and OS X Written with Delphi XE7 | confirmed: `LICENSE` |
 | [netdur/cplus](https://github.com/netdur/cplus) | 6 | Dev tools & libraries | Experimental, pre-1.0 systems programming language and toolchain (C+); standard-library manifests switched to LicenseRef-MITNC-1.0, templates still default new projects to MIT | declared: `description / manifests (manual check)` |
 
 Detail table: the 24 most-starred adopters with retrieved star counts, plus netdur/cplus as the fastest documented adoption. No icons are shown: none of these projects' logos were verified for this list, and a name alone beats a screenshot standing in as an icon.
 
 ## The shape of adoption
 
-- **807 adopters across 217 accounts.** The long tail is bulk relicensing: the most prolific accounts are rayhanadev (61), newjordan (35), Atlas3DSS (30), long2ice (30), jamesarslan (20), deltartificial (17), ledmaster (17), liuyejinghong (17). One account relicensing its whole portfolio is a statement, not 61 independent decisions — read the total with that in mind.
-- **Confirmed vs declared:** 634 repositories carry the MITNC-1.0 text in a `LICENSE` file; 173 declare it in a README, manifest or description without a confirmed license file in these sweeps. Declared rows were not individually re-read; a README claim can lag or lead the actual `LICENSE`.
+- **808 adopters across 218 accounts.** The long tail is bulk relicensing: the most prolific accounts are rayhanadev (61), newjordan (35), Atlas3DSS (30), long2ice (30), jamesarslan (20), deltartificial (17), ledmaster (17), liuyejinghong (17). One account relicensing its whole portfolio is a statement, not 61 independent decisions — read the total with that in mind.
+- **Confirmed vs declared:** 635 repositories carry the MITNC-1.0 text in a `LICENSE` file; 173 declare it in a README, manifest or description without a confirmed license file in these sweeps. Declared rows were not individually re-read; a README claim can lag or lead the actual `LICENSE`.
 - **Mentions are not adoption:** 149 further repositories in the first sweep mention MITNC-1.0 only in news digests, blogs, feeds or changelogs. They are excluded above and listed nowhere as adopters; the second sweep did not reclassify mentions, so that figure is a floor, not a current total.
 - **What adoption costs:** OSI open-source status, a recognised SPDX identifier (use `LicenseRef-MITNC-1.0`), and clean downstream licensing. What it buys is a public, in-repo statement; enforcement against crawlers/training pipelines is untested, and `robots.txt` does not govern GitHub-hosted repositories.
 
@@ -71,7 +71,7 @@ Detail table: the 24 most-starred adopters with retrieved star counts, plus netd
 
 No existing `awesome-mitnc` or comprehensive MITNC adopter list was found on 20 December 2026 (GitHub name search: 0; web search: no adopter list). Related, credited, and not counted as adopters: [nentor/noco-licenses](https://github.com/nentor/noco-licenses) (sibling no-clause license templates) and the license's own adoption guide in [the-shop/mitnc](https://github.com/the-shop/mitnc). If a curated adopter list appears, it will be linked here.
 
-## Full index (807 adopters)
+## Full index (808 adopters)
 
 Sorted by stars where retrieved; “—” = star count not retrieved in this sweep (rate-limited metadata pass), not zero. Evidence: **confirmed** = MITNC-1.0 text in the named license file; **declared** = MITNC-1.0 in README/manifest/description.
 
@@ -81,6 +81,7 @@ Sorted by stars where retrieved; “—” = star count not retrieved in this sw
 | [sergiotapia/magnetissimo](https://github.com/sergiotapia/magnetissimo) | 3,117 | confirmed | Elixir | Web application that indexes all popular torrent sites, and saves it to the local database |
 | [first-fluke/oh-my-agent](https://github.com/first-fluke/oh-my-agent) | 1,520 | confirmed | TypeScript | Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates. |
 | [cosmiciron/vmprint](https://github.com/cosmiciron/vmprint) | 671 | confirmed | TypeScript | This layout engine can solve the hardest layout problems imaginable. Its output is DTP grade and deterministic. It's faster than engines written in C++ because it's not traditional. Backed by game engine tech, it has a microkernel and runs a spatial-temporal simulation instead of a giant complex pagination loop. |
+| [yogsoth-ai/de-anthropocentric-research-engine](https://github.com/yogsoth-ai/de-anthropocentric-research-engine) | 568 | confirmed | Markdown | A de-anthropocentric research engine. DARE is a field manual for AI scientists. Free from rigid workflows, agents can invent their own ways to explore the unknown. Humans can focus on the creative work of imagining new questions and using taste to decide which to pursue. |
 | [OpenAgentsInc/openagents](https://github.com/OpenAgentsInc/openagents) | 492 | confirmed | TypeScript | Agents 2.0 |
 | [alesha-pro/weird-silicon](https://github.com/alesha-pro/weird-silicon) | 452 | confirmed | Python | Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads. |
 | [first-fluke/fullstack-starter](https://github.com/first-fluke/fullstack-starter) | 234 | confirmed | TypeScript | Production-ready fullstack monorepo template with Next.js, Litestar, Flutter, Terraform, and mise |

@@ -3,8 +3,8 @@
  "license": "MITNC-1.0",
  "anchor": "the-shop/mitnc",
  "counts": {
-  "adopters_indexed": 807,
-  "confirmed_license_file": 634,
+  "adopters_indexed": 808,
+  "confirmed_license_file": 635,
   "declared": 173,
   "mention_only_excluded": 149,
   "detail": 25
@@ -53,6 +53,17 @@
    "evidence": "LICENSE",
    "category": "Creative & media",
    "created_at": "2026-03-01"
+  },
+  {
+   "repo": "yogsoth-ai/de-anthropocentric-research-engine",
+   "url": "https://github.com/yogsoth-ai/de-anthropocentric-research-engine",
+   "stars": 568,
+   "description": "A de-anthropocentric research engine. DARE is a field manual for AI scientists. Free from rigid workflows, agents can invent their own ways to explore the unknown. Humans can focus on the creative work of imagining new questions and using taste to decide which to pursue.",
+   "language": "Markdown",
+   "evidence_class": "confirmed",
+   "evidence": "LICENSE",
+   "category": "AI & agents",
+   "created_at": "2026-02-10"
   },
   {
    "repo": "OpenAgentsInc/openagents",
